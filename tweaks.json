@@ -23,7 +23,6 @@
       "name": "SpringBoard Prefs (Static)",
       "description": "One-shot layout and dock opacity tweak with no background loop or cylinder hook.",
       "version": "1.0.0",
-      "mode": "static",
       "scriptURL": "https://raw.githubusercontent.com/k69227598-cell/Falling-icons-tweak/main/SpringBoardPrefs.js",
       "symbol": "slider.horizontal.3"
     }
