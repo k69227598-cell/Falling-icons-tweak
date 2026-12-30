@@ -9,6 +9,14 @@
       "version": "1.0.0",
       "scriptURL": "https://raw.githubusercontent.com/k69227598-cell/Falling-icons-tweak/main/FallingIcons.js",
       "symbol": "arrow.down.app.fill"
+    },
+    {
+      "id": "k69227598-cell.rainbowborder",
+      "name": "Rainbow Border",
+      "description": "Animated color-cycling border around the screen with customizable thickness.",
+      "version": "1.0.0",
+      "scriptURL": "https://raw.githubusercontent.com/k69227598-cell/Falling-icons-tweak/main/RainbowBorder.js",
+      "symbol": "rectangle.inset.filled"
     }
   ]
 }
