@@ -7,7 +7,7 @@
       "name": "Falling Icons",
       "description": "Gravity and bounce physics for Home Screen icons based on tilt.",
       "version": "1.0.0",
-      "scriptURL": "https://k69227598-cell.github.io/YOUR-REPO-NAME/Falling-icons-tweak.js",
+      "scriptURL": "https://raw.githubusercontent.com/k69227598-cell/Falling-icons-tweak/main/FallingIcons.js",
       "symbol": "arrow.down.app.fill"
     }
   ]
